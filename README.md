@@ -1,5 +1,41 @@
-# n8n_automations
-This repository contains a collection of n8n automation templates sourced from the internet. These templates are designed to help automate a wide range of tasks and workflows using n8n, making it easier for users to discover and use ready-made automations for various platforms and services.
+# Awesome n8n Templates
+
+[![CI](https://github.com/coolrey3/awesome-n8n-templates/actions/workflows/ci.yml/badge.svg)](https://github.com/coolrey3/awesome-n8n-templates/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated collection of n8n automation templates for various platforms and services
+
+This repository contains hundreds of n8n automation templates sourced from the internet. These templates help automate tasks and workflows using n8n, making it easier to discover and use ready-made automations for various platforms and services.
+
+## 🚀 Quick Start
+
+1. Browse the categories below to find a template
+2. Download the template file
+3. Import it into your n8n instance
+4. Configure your credentials and customize as needed
+5. Start automating!
+
+## 📋 Table of Contents
+
+- [Gmail & Email Automation](#gmail--email-automation)
+- [Telegram](#telegram)
+- [Google Drive & Google Sheets](#google-drive--google-sheets)
+- [Slack](#slack)
+- [Notion](#notion)
+- [Airtable](#airtable)
+- [OpenAI & LLMs](#openai--llms)
+- [WhatsApp](#whatsapp)
+- [Discord](#discord)
+- [WordPress](#wordpress)
+- [PDF & Document Processing](#pdf--document-processing)
+- [Other Integrations & Use Cases](#other-integrations--use-cases)
+- [AI Research, RAG, and Data Analysis](#ai-research-rag-and-data-analysis)
+- [Instagram, Twitter, Social Media](#instagram-twitter-social-media)
+- [Forms & Surveys](#forms--surveys)
+- [Database & Storage](#database--storage)
+- [Other](#other)
 
 ---
 
@@ -235,4 +271,38 @@ Check out my [n8n Twitter Thread Fetcher workflow](https://n8n.io/workflows/4088
 
 ---
 
-If you would like to contribute additional templates or suggest new categories, feel free to open an issue or pull request!
+## 🤝 Contributing
+
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting a pull request.
+
+### How to Contribute
+
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature/add-new-template`)
+3. Add your template to the appropriate category
+4. Update the README.md with your template
+5. Commit your changes (`git commit -am 'Add new template for X'`)
+6. Push to the branch (`git push origin feature/add-new-template`)
+7. Create a Pull Request
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+All templates in this repository were sourced from the internet and belong to their respective creators. This is a community-driven collection for easy access and sharing.
+
+## 📞 Support
+
+If you have questions or need help:
+
+- Open an [issue](https://github.com/coolrey3/awesome-n8n-templates/issues)
+- Check the [n8n community forum](https://community.n8n.io/)
+- Visit [n8n documentation](https://docs.n8n.io/)
+
+---
+
+**Star ⭐ this repository if you find it helpful!**
