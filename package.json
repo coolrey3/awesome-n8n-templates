@@ -1,0 +1,40 @@
+{
+  "name": "awesome-n8n-templates",
+  "version": "1.0.0",
+  "description": "A curated collection of n8n automation templates sourced from the internet",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coolrey3/awesome-n8n-templates.git"
+  },
+  "keywords": [
+    "n8n",
+    "automation",
+    "workflows",
+    "templates",
+    "no-code",
+    "low-code",
+    "ai",
+    "integrations"
+  ],
+  "author": "Enes Cingoz",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/coolrey3/awesome-n8n-templates/issues"
+  },
+  "homepage": "https://github.com/coolrey3/awesome-n8n-templates#readme",
+  "scripts": {
+    "lint": "prettier --check .",
+    "format": "prettier --write .",
+    "validate": "node scripts/validate-structure.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "type-check": "tsc --noEmit -p jsconfig.json"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.3.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.9.3"
+  }
+}
