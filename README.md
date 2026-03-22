@@ -40,15 +40,16 @@ This repository contains hundreds of n8n automation templates sourced from the i
 ---
 
 ## Disclaimer
+
 All automation templates in this repository were found online and are uploaded here solely for easy access and sharing. None of the templates are created or owned by the repository author. If you encounter any issues, errors, or damages resulting from the use of these templates, the repository author assumes no responsibility or liability. All rights to the original templates belong to their respective creators.
 
 ---
 
-☕ Before diving into the long list of categories and templates, grab your coffee-and if you enjoy my work, don’t forget to buy me a coffee! 
+☕ Before diving into the long list of categories and templates, grab your coffee-and if you enjoy my work, don’t forget to buy me a coffee!
 
 <a href="https://buymeacoffee.com/enescingoz" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
---- 
+---
 
 ## Categories & Template List
 
@@ -165,15 +166,15 @@ Check out my [n8n Twitter Thread Fetcher workflow](https://n8n.io/workflows/4088
 - AI Powered Web Scraping with Jina, Google Sheets and OpenAI: the EASY way
 - AI-powered WooCommerce Support-Agent
 - ⚡AI-Powered YouTube Video Summarization & Analysis
-- AI_ Ask questions about any data source (using the n8n workflow retriever)
-- AI_ Summarize podcast episode and enhance using Wikipedia
+- AI\_ Ask questions about any data source (using the n8n workflow retriever)
+- AI\_ Summarize podcast episode and enhance using Wikipedia
 - AI Voice Chatbot with ElevenLabs & OpenAI for Customer Service and Restaurants
 - AI Voice Chat using Webhook, Memory Manager, OpenAI, Google Gemini & ElevenLabs
 - AI web researcher for sales
 - AI Youtube Trend Finder Based On Niche
 - AI Automated HR Workflow for CV Analysis and Candidate Evaluation
 - AI Agent with Ollama for current weather and wiki
-- AI Agent _ Google calendar assistant using OpenAI
+- AI Agent \_ Google calendar assistant using OpenAI
 - AI Agent to chat with Supabase_PostgreSQL DB
 - AI Agent To Chat With Files In Supabase Storage
 - AI Agent to chat with you Search Console Data, using OpenAI and Postgres

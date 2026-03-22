@@ -68,6 +68,7 @@ Before submitting:
 ## Questions?
 
 If you're unsure about anything, feel free to:
+
 - Open an issue to discuss your contribution
 - Ask questions in your pull request
 - Reach out to the maintainers

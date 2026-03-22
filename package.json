@@ -25,9 +25,16 @@
   "scripts": {
     "lint": "prettier --check .",
     "format": "prettier --write .",
-    "validate": "node scripts/validate-structure.js"
+    "validate": "node scripts/validate-structure.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "type-check": "tsc --noEmit -p jsconfig.json"
   },
   "devDependencies": {
-    "prettier": "^3.2.5"
+    "@types/jest": "^30.0.0",
+    "jest": "^30.3.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.9.3"
   }
 }

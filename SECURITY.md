@@ -19,7 +19,7 @@ When using templates from this repository:
 
 2. **Review before importing**: Always review template code before importing into your n8n instance.
 
-3. **API Keys and Tokens**: 
+3. **API Keys and Tokens**:
    - Never hardcode API keys or tokens
    - Use n8n's built-in credential management
    - Rotate keys regularly

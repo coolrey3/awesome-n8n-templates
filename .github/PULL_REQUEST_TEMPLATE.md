@@ -17,13 +17,13 @@
 
 <!-- List the templates you've added or modified -->
 
-- 
+-
 
 ## Category
 
 <!-- Which category does this belong to? -->
 
-Category: 
+Category:
 
 ## Checklist
 
@@ -46,7 +46,7 @@ Category:
 
 <!-- If this template was sourced from elsewhere, please provide attribution -->
 
-Source: 
+Source:
 
 ---
 

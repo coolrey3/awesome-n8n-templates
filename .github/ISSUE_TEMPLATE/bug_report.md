@@ -1,9 +1,9 @@
 ---
 name: Bug Report
 about: Report an issue with a template or the repository
-title: '[BUG] '
+title: "[BUG] "
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
 ## Describe the Bug
@@ -12,9 +12,9 @@ assignees: ''
 
 ## Template Information
 
-- **Template Name**: 
-- **Category**: 
-- **File Path**: 
+- **Template Name**:
+- **Category**:
+- **File Path**:
 
 ## Expected Behavior
 
@@ -26,15 +26,15 @@ assignees: ''
 
 ## Steps to Reproduce
 
-1. 
-2. 
-3. 
+1.
+2.
+3.
 
 ## Environment
 
-- n8n Version: 
-- Node.js Version: 
-- Operating System: 
+- n8n Version:
+- Node.js Version:
+- Operating System:
 
 ## Screenshots
 
